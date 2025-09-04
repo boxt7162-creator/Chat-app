@@ -1,0 +1,30 @@
+{
+  "General": {
+    "name": "General",
+    "creator": "System",
+    "created_at": "2025-09-04T23:08:26.257590",
+    "description": "General discussion room",
+    "is_default": true
+  },
+  "Zero to Knowing": {
+    "name": "Zero to Knowing",
+    "creator": "System",
+    "created_at": "2025-09-04T23:08:26.257598",
+    "description": "Learning and knowledge sharing",
+    "is_default": true
+  },
+  "Code with Josh": {
+    "name": "Code with Josh",
+    "creator": "System",
+    "created_at": "2025-09-04T23:08:26.257599",
+    "description": "Programming discussions",
+    "is_default": true
+  },
+  "The Nerd Nook": {
+    "name": "The Nerd Nook",
+    "creator": "System",
+    "created_at": "2025-09-04T23:08:26.257600",
+    "description": "Tech and gaming discussions",
+    "is_default": true
+  }
+}
